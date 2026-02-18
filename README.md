@@ -1,7 +1,6 @@
 
 **E-Commerce Fraud Detection System**.
 
-You can copy-paste this into your GitHub project.
 
 ---
 
